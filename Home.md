@@ -8,6 +8,9 @@ PostgreSQL is a database system, where our data will be stored. PostgreSQL works
 ...
 
 ## Installation of GeoServer
+GeoServer is a program that provides geodata transformation from different sources (database, file, remote sources) into layers, and serves them in the OGC standard services: WMS, WFS, WCS. This allows other programs to fetch data in an standarized way, making the development of webmaps easy.
+
+- For installing GeoServer, please follow the steps in here: https://docs.geoserver.org/
 
 ## Upload data
 
