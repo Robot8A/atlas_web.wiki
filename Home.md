@@ -1,1 +1,1 @@
-Welcome to the atlas_web wiki!
+Documentation home page
