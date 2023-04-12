@@ -5,9 +5,9 @@ PostgreSQL is a database system, where our data will be stored. PostgreSQL works
 - For installing PostgreSQL, please follow the steps in here: https://www.postgresql.org/docs/
 - For installing PostGIS, please follow the steps in here: https://postgis.net/docs/
 
-The recommended way of installing is by launching the postgis/postgis Docker Image: https://registry.hub.docker.com/r/postgis/postgis/
+The recommended, and fastest, way of installing is by launching the postgis/postgis Docker Image: https://registry.hub.docker.com/r/postgis/postgis/
 
-...
+Create a new database and activate (create) the PostGIS extension on it: https://postgis.net/workshops/postgis-intro/creating_db.html
 
 ## Installation of GeoServer
 GeoServer is a program that provides geodata transformation from different sources (database, file, remote sources) into layers, and serves them in the OGC standard services: WMS, WFS, WCS. This allows other programs to fetch data in an standarized way, making the development of webmaps easy.
