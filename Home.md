@@ -5,6 +5,8 @@ PostgreSQL is a database system, where our data will be stored. PostgreSQL works
 - For installing PostgreSQL, please follow the steps in here: https://www.postgresql.org/docs/
 - For installing PostGIS, please follow the steps in here: https://postgis.net/docs/
 
+The recommended way of installing is by launching the postgis/postgis Docker Image: https://registry.hub.docker.com/r/postgis/postgis/
+
 ...
 
 ## Installation of GeoServer
