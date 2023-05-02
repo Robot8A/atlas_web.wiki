@@ -18,6 +18,8 @@ GeoServer is a program that provides geodata transformation from different sourc
 ## Upload data
 See [Database structure](https://github.com/Robot8A/atlas_web/wiki/Database-structure)
 
+Keeping a regular backup of your database is recommended.
+
 ## Running web page
 The easiest way is to run the httpd Docker Image: https://hub.docker.com/_/httpd
 After it is running, enter into it with `docker exec -it <container-name> /bin/bash`, clone this github repository, and change the cloned directory name to `htdocs`. For updating the web page each time, do `git pull`.
