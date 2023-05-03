@@ -33,4 +33,18 @@ bezirksteile
 |15.4|7150214.46|Waldtrudering|0103000...|
 |...|...|...|...|
 
+divergent
+|bzt_id|value|value_desc|filter1|filter2|
+|---|---|---|---|---|
+|10.1|-57.14|P_NUTZ_PKW.GEN.DIF|gender|auto_usage|
+|22.1|-22.67|P_NUTZ_PKW.GEN.DIF|gender|auto_usage|
+|...|...|...|...|...|
+
+exposure
+|bzt_id|value|value_type|value_desc|
+|---|---|---|---|
+|10.1|0.17|accidents|Accidents/ha/year|
+|22.1|0.03|accidents|Accidents/ha/year|
+|...|...|...|...|
+
 ...
