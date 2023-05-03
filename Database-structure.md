@@ -47,4 +47,17 @@ exposure
 |22.1|0.03|accidents|Accidents/ha/year|
 |...|...|...|...|
 
+income
+|bzt_id|value|value_type|value_desc|
+|---|---|---|---|
+|10.1|1600|income|€ per capita|
+|22.1|1561|income|€ per capita|
+|...|...|...|...|
+
+pois
+|osm_id|name|geometry|amenity|
+|---|---|---|---|
+|277971324|Kieser Training|0101000...|s|
+|277976227|Kieser Training|0101000...|s|
+|...|...|...|...|
 ...
