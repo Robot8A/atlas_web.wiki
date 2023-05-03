@@ -22,4 +22,21 @@ Keeping a regular backup of your database is recommended.
 
 ## Running web page
 The easiest way is to run the httpd Docker Image: https://hub.docker.com/_/httpd
-After it is running, enter into it with `docker exec -it <container-name> /bin/bash`, clone this github repository, and change the cloned directory name to `htdocs`. For updating the web page each time, do `git pull`.
+
+Run it with
+`docker run -dit --name <container-name> -p 80:80 -p 443:443 httpd`
+
+After it is running, enter into it with `docker exec -it <container-name> /bin/bash`.
+
+--OPTIONAL SSL CONFIG
+Activate the SSL by running
+`sed -i \
+-e 's/^#\(Include .*httpd-ssl.conf\)/\1/' \
+-e 's/^#\(LoadModule .*mod_ssl.so\)/\1/' \
+-e 's/^#\(LoadModule .*mod_socache_shmcb.so\)/\1/' \
+conf/httpd.conf`
+
+And copying the certificate files to `conf`.
+--END OPTIONAL SSL CONFIG
+
+Still inside the container, clone this github repository, and change the cloned directory name to `htdocs`. For updating the web page each time, do `git pull`.
