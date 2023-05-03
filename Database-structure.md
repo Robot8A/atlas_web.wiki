@@ -10,6 +10,27 @@ areas
 |---|---|---|
 |010600...|cc|w_700|
 |010600...|f|w_700|
-|...|...|
+|...|...|...|
+
+availability
+|bzt_id|value|value_type|value_desc|
+|---|---|---|---|
+|10.1|0.051027191|cycleway_density|km/ha|
+|22.1|0.006623753|cycleway_density|km/ha|
+|...|...|...|...|
+
+behaviour
+|bzt_id|value|value_type|value_desc|
+|---|---|---|---|
+|10.1|36.8421053|bike_usage|%|
+|22.1|40.8|bike_usage|%|
+|...|...|...|...|
+
+bezirksteile
+|id|area|name|geom|
+|---|---|---|---|
+|2.6|411253.49|Am Schlachthof|0103000...|
+|15.4|7150214.46|Waldtrudering|0103000...|
+|...|...|...|...|
 
 ...
