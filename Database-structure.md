@@ -60,4 +60,17 @@ pois
 |277971324|Kieser Training|0101000...|s|
 |277976227|Kieser Training|0101000...|s|
 |...|...|...|...|
-...
+
+population
+|bzt_id|value|value_desc|user|
+|---|---|---|---|
+|10.1|19|pop_percentage|o65|
+|22.1|17.8|pop_percentage|o65|
+|...|...|...|...|
+
+quartiles_hilo
+|table_name|quart|
+|---|---|
+|population|0.75|
+|accessibility|0.25|
+|...|...|
