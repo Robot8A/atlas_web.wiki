@@ -42,3 +42,11 @@ And copying the certificate files to `conf`.
 --END OPTIONAL SSL CONFIG
 
 Still inside the container, clone this github repository, and change the cloned directory name to `htdocs`. For updating the web page each time, do `git pull`.
+
+## Server architecture summary
+3 docker containers:
+- PostgreSQL (:5432)
+- GeoServer (:8080)
+- Apache HTTPD (:80 & :443)
+
+PostgreSQL <- SQL Query -> GeoServer <- WFS JSONP -> Apache
