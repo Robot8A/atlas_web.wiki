@@ -127,7 +127,7 @@ SELECT bzt_id,
 FROM population_non_normalized;`
 
 ### acc_non_normalized
-CREATE VIEW acc_non_normalized as
+`CREATE VIEW acc_non_normalized as
 SELECT bzt_id,
 MAX(CASE WHEN amenity = 'h' THEN value END) AS h,
 MAX(CASE WHEN amenity = 'e' THEN value END) AS e,
